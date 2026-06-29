@@ -1,0 +1,31 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Banco de dados local
+*.db
+*.db-wal
+*.db-shm
+
+# Arquivos de dados brutos (podem ser grandes)
+*.zip
+*.csv
+*.parquet
+temp_extracao/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
